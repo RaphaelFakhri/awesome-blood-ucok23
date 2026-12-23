@@ -282,7 +282,10 @@ Fresh plasma from the community.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - Interactive showcase gallery of Blood's `ui.kit` components.
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Fast RDP client library written in Blood.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - High-throughput CommonMark-to-HTML parser written in Blood (1.6 GB/s single-core).
+- [bpe](https://github.com/superintelligenceco/bpe) - Pure-Blood `tiktoken`-compatible BPE tokenizer (`cl100k_base`, `o200k_base`, `r50k_base`) with parallel batch encoding and BPE training (6.5x-14.4x faster than Rust `tiktoken`).
+- [hnsw](https://github.com/superintelligenceco/hnsw) - Pure-Blood SIMD-accelerated HNSW approximate nearest-neighbor vector index (`f32x4.fma` + `i8x16.sdot` SQ8, flat arenas, binary persistence).
 - [ichor](https://github.com/MoonKraken/ichor) - Experimental full-stack web framework written in Blood, modeled after Leptos.
+- [uuid](https://github.com/superintelligenceco/uuid) - Zero-allocation RFC 9562 UUID (v4/v5/v7 + monotonic v7), ULID, and NanoID library for Blood.
 
 ## Community Applications & CLI Tools
 
